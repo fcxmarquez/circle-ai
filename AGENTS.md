@@ -35,7 +35,6 @@ This file provides guidance to AI agent when working with code in this repositor
 
 ### Git Workflow
 
-- Ask for the confirmation of the user before committing code.
 - The commit doesn't have to have a body. Has to be brief. Don't mention you as co-author in the commit message.
 - Follows @commitlint/config-conventional standards
 
